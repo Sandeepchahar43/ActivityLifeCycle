@@ -20,10 +20,7 @@ class MainActivity2 : AppCompatActivity() {
         binding = ActivityMain2Binding.inflate(layoutInflater)
         setContentView(binding.root)
 
-        binding.button2.setOnClickListener{
-            var intent = Intent(this,MainActivity::class.java)
-            startActivity(intent)
-        }
+
     }
 
     override fun onStart() {
